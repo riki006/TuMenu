@@ -1,0 +1,17 @@
+
+# Android Studio
+.gradle/
+**/build/
+local.properties
+.idea/
+*.iml
+
+# PHP y archivos temporales
+*.log
+.DS_Store
+Thumbs.db
+
+# Configuración privada
+.env
+.env.*
+!.env.example

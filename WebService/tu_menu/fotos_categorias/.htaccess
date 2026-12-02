@@ -1,0 +1,11 @@
+
+Options -Indexes -ExecCGI
+
+<FilesMatch ".*">
+    Require all denied
+</FilesMatch>
+
+<FilesMatch "^[a-f0-9]{32}\.(jpg|png|webp)$">
+    Require all granted
+    SetHandler default-handler
+</FilesMatch>
